@@ -1,0 +1,24 @@
+.way {
+   padding: 10px 10px;
+   display: flex;
+   justify-content: space-between;
+   flex-wrap: wrap;
+}
+
+.boxS {
+   &:first-child .pack {
+      justify-content: flex-start;
+   }
+
+   &:last-child .pack {
+      justify-content: flex-end;
+   }
+}
+
+.pack {
+   display: flex;
+   justify-content: center;
+   gap: 7px;
+   flex-wrap: wrap;
+   padding-bottom: 7px;
+}
